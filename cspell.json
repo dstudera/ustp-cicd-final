@@ -1,0 +1,19 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "vscode",
+    "cicd",
+    "ustp",
+    "vitest",
+    "dstudera",
+    "tailwindcss",
+    "dependabot",
+    "codeowners"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "dist",
+    "package-lock.json"
+  ]
+}
