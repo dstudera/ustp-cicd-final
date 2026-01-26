@@ -9,7 +9,7 @@ type GameBoardProps = {
 
 export function GameBoard({ board, currentPiece, gameOver }: GameBoardProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const x = "test";
+  const x = "test2";
 
   useEffect(() => {
     const canvas = canvasRef.current;
